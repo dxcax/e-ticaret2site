@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>İletişim</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="background-overlay"></div>
+    <!-- Navbar -->
+    <div class="navbar">
+        <a href="anasayfa.html">Anasayfa</a>
+        <a href="hakkimda.html">Hakkımda</a>
+        <a href="unsecureiletisim.html">HTML Inj. & XSS (Açık)</a>
+        <a href="secureiletisim.html" class="active">HTML Inj. & XSS (Kapalı)</a>
+        <a href="unsecurearama.php">SQLi & XSS (Açık)</a>
+        <a href="securearama.php">SQLi & XSS (Kapalı)</a>
+        <a href="unsecurelogin.php">SQLi Login (Açık)</a>
+        <a href="securelogin.php">SQLi Login (Kapalı)</a>
+    </div>
+
+    <!-- İletişim Formu -->
+    <div class="contact-container">
+        <h1>İletişime Geçin</h1>
+        <form action="giletisim.php" method="POST" class="contact-form">
+            <div class="form-group">
+                <label for="name">İsim:</label>
+                <input type="text" id="name" name="securename" placeholder="Adınızı girin" required>
+            </div>
+
+            <div class="form-group">
+                <label for="surname">Soyisim:</label>
+                <input type="text" id="surname" name="securesurname" placeholder="Soyadınızı girin" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Telefon:</label>
+                <input type="tel" id="phone" name="securephone" placeholder="Telefon numaranızı girin" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">E-posta:</label>
+                <input type="email" id="email" name="secureemail" placeholder="E-posta adresinizi girin" required>
+            </div>
+
+            <div class="form-group">
+                <label for="subject">Konu:</label>
+                <textarea id="text" name="securesubject" placeholder="Konunuzu buraya yazın" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Mesaj:</label>
+                <textarea id="message" name="securemessage" rows="5" placeholder="Mesajınızı buraya yazın" required></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Gönder</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
